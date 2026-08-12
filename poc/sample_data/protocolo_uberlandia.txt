@@ -1,0 +1,15 @@
+*Solicitação de medicação: ( ) SIM (X) NÃO
+*Cidade / UF em que reside o segurado: Uberlândia - MG
+*Aceita reembolso: ( ) SIM (X) NÃO
+
+** INFORMAÇÕES IMPORTANTES **
+*Peso paciente? 72kg
+*Altura paciente? 1,70
+*Faz uso de Medicação? ( ) NÃO
+*Alérgico a medicação? ( ) SIM Qual?
+*Gestante ( ) NÃO
+
+*Manifestação do Segurado: Prezados, o segurado reside em Uberlândia/MG e precisa
+realizar um exame de ressonância magnética da coluna lombar com urgência, por
+indicação do ortopedista após episódio de lombalgia intensa. Solicita indicação de
+prestador próximo que possa atender no menor prazo possível.

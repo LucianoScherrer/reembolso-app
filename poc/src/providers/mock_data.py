@@ -1,0 +1,136 @@
+"""Base fictícia de prestadores -- reserva/fallback em código.
+
+Para editar a base sem mexer em código, use o CSV em
+`sample_data/prestadores.csv` (abre no Excel); `base_loader.load_providers()`
+lê o CSV e só cai nesta lista se o CSV não existir. Em produção, a fonte seria
+uma chamada à API do Guia Médico (rede oficial) + base própria de parceiros.
+
+Todos os nomes, telefones e e-mails abaixo são fictícios.
+"""
+
+from __future__ import annotations
+
+from ..models import Provider
+
+MOCK_PROVIDERS: list[Provider] = [
+    Provider(
+        name="Clínica CardioVida",
+        city="Goiânia",
+        state="GO",
+        specialties=["Cardiologia", "Ergometria"],
+        procedures=["Teste ergométrico computadorizado", "Eletrocardiograma"],
+        tuss_codes=["40101037", "40101010"],
+        phone="(62) 3000-1111",
+        email="agenda@cardiovida.example.com",
+        in_official_network=True,
+        past_success_rate=0.8,
+    ),
+    Provider(
+        name="Instituto Bem Estar Diagnóstico",
+        city="Goiânia",
+        state="GO",
+        specialties=["Diagnóstico por imagem", "Cardiologia"],
+        procedures=["Teste ergométrico", "Ressonância magnética"],
+        tuss_codes=["40101037", "40901220"],
+        phone="(62) 3000-2222",
+        email="contato@bemestardiagnostico.example.com",
+        in_official_network=True,
+        past_success_rate=0.6,
+    ),
+    Provider(
+        name="Centro Médico Vida Nova",
+        city="Goianésia",
+        state="GO",
+        specialties=["Clínica geral"],
+        procedures=["Consulta clínica geral", "Eletrocardiograma basal"],
+        tuss_codes=["10101012", "40101010"],
+        phone="(62) 3300-3333",
+        email=None,
+        in_official_network=False,
+        past_success_rate=0.55,
+    ),
+    Provider(
+        name="Clínica Coração Ativo",
+        city="Goianésia",
+        state="GO",
+        specialties=["Cardiologia"],
+        procedures=["Teste ergométrico computadorizado", "Holter 24h"],
+        tuss_codes=["40101037", "40101088"],
+        phone="(62) 3300-4444",
+        email="marcacao@coracaoativo.example.com",
+        in_official_network=False,
+        past_success_rate=0.7,
+    ),
+    Provider(
+        name="Diagnóstico Ceres Saúde",
+        city="Ceres",
+        state="GO",
+        specialties=["Diagnóstico por imagem", "Cardiologia"],
+        procedures=["Ecocardiograma", "Teste ergométrico"],
+        tuss_codes=["40901165", "40101037"],
+        phone="(62) 3400-5555",
+        email="atendimento@ceressaude.example.com",
+        in_official_network=False,
+        past_success_rate=0.65,
+    ),
+    Provider(
+        name="Hospital do Litoral - Unidade Joinville",
+        city="Joinville",
+        state="SC",
+        specialties=["Cardiologia", "Diagnóstico por imagem"],
+        procedures=["Ecocardiograma", "Teste ergométrico computadorizado"],
+        tuss_codes=["40901165", "40101037"],
+        phone="(47) 3000-6666",
+        email="agendamento@hlitoral.example.com",
+        in_official_network=True,
+        past_success_rate=0.75,
+    ),
+    Provider(
+        name="OrtoClin Goiânia",
+        city="Goiânia",
+        state="GO",
+        specialties=["Ortopedia", "Diagnóstico por imagem"],
+        procedures=["Ressonância magnética de coluna", "Ressonância magnética de joelho"],
+        tuss_codes=["40901255", "40901220"],
+        phone="(62) 3000-7777",
+        email="agenda@ortoclin.example.com",
+        in_official_network=True,
+        past_success_rate=0.7,
+    ),
+    Provider(
+        name="Fisio&Saúde Goianésia",
+        city="Goianésia",
+        state="GO",
+        specialties=["Fisioterapia", "Ortopedia"],
+        procedures=["Sessão de fisioterapia motora", "Avaliação ortopédica"],
+        tuss_codes=["20101031", "10101012"],
+        phone="(62) 3300-8888",
+        email=None,
+        in_official_network=False,
+        past_success_rate=0.5,
+    ),
+    Provider(
+        name="Instituto Pediátrico Joinville",
+        city="Joinville",
+        state="SC",
+        specialties=["Pediatria", "Diagnóstico por imagem"],
+        procedures=["Ecocardiograma pediátrico", "Consulta pediátrica"],
+        tuss_codes=["40901165", "10101012"],
+        phone="(47) 3000-9999",
+        email="marcacao@pediatricojlle.example.com",
+        in_official_network=True,
+        past_success_rate=0.68,
+    ),
+    Provider(
+        name="Clínica Vida Plena Ceres",
+        city="Ceres",
+        state="GO",
+        specialties=["Clínica geral", "Cardiologia"],
+        procedures=["Eletrocardiograma", "Consulta clínica geral", "Teste ergométrico"],
+        tuss_codes=["40101010", "10101012", "40101037"],
+        phone="(62) 3400-1010",
+        email="contato@vidaplenaceres.example.com",
+        in_official_network=False,
+        past_success_rate=0.6,
+    ),
+]

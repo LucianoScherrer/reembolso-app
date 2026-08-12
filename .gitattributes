@@ -1,0 +1,10 @@
+# Normaliza fim de linha: guarda tudo como LF no repositório,
+# faz checkout conforme a plataforma. Evita os avisos "LF will be replaced by CRLF".
+* text=auto eol=lf
+
+# Arquivos binários — nunca normalizar/diff como texto.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.pptx binary
+*.parquet binary

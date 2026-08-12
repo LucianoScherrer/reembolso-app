@@ -1,0 +1,10 @@
+# Config lido pelo Streamlit Community Cloud (na raiz do repo, que é o CWD no Cloud).
+# Só o tema: no Cloud o servidor/porta são gerenciados pela plataforma (não fixar porta
+# aqui). A porta/ngrok do uso local ficam em poc/.streamlit/config.toml.
+[theme]
+base = "light"
+primaryColor = "#008550"          # verde Unimed
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eef5f0"
+textColor = "#0b0b0b"
+font = "sans serif"

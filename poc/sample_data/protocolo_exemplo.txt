@@ -1,0 +1,16 @@
+*Solicitação de medicação: ( ) SIM (X) NÃO
+*Cidade / UF em que reside o segurado: Goianésia (também aceita Ceres) - Goiânia não pois é longe
+*Aceita reembolso: ( ) SIM (X) NÃO
+
+** INFORMAÇÕES IMPORTANTES **
+*Peso paciente? 68kg
+*Altura paciente? 1,60
+*Faz uso de Medicação? (X) SIM Qual? Ácido fólico
+*Alérgico a medicação? ( ) SIM Qual?
+*Gestante ( X ) SIM Quantas Semanas? 24
+
+*Manifestação do Segurado: Prezados, a segurada informa que está grávida e com
+urgência para fazer o exame de teste ergométrico em razão de acompanhamento
+pré-admissional. Precisa concluir os exames o quanto antes pois o prazo do
+processo seletivo encerra em breve. Não tem condições de arcar com o exame
+particular. Poderiam priorizar a tratativa, por gentileza?
